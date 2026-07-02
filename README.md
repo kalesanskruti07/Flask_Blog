@@ -164,4 +164,4 @@ Include screenshots of:
 
 ## Author
 
-Dnyaneshwari Shinde
+Sanskruti Kale
